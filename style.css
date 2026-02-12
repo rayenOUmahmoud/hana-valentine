@@ -1,0 +1,97 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#ff4d6d,#ff85a1);
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+color:white;
+z-index:2;
+}
+
+h1{
+font-size:3rem;
+animation:fadeDown 2s ease;
+}
+
+p{
+margin-top:15px;
+font-size:1.2rem;
+opacity:.8;
+animation:fadeUp 2s ease;
+}
+
+button{
+margin-top:30px;
+padding:12px 35px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+font-size:1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.heart{
+position:absolute;
+width:20px;
+height:20px;
+background:red;
+transform:rotate(45deg);
+animation:float 6s infinite;
+}
+
+.heart:before,.heart:after{
+content:'';
+width:20px;
+height:20px;
+background:red;
+position:absolute;
+border-radius:50%;
+}
+
+.heart:before{
+top:-10px;
+left:0;
+}
+
+.heart:after{
+left:-10px;
+top:0;
+}
+
+@keyframes float{
+0%{transform:translateY(0) rotate(45deg);opacity:1;}
+100%{transform:translateY(-800px) rotate(45deg);opacity:0;}
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px);}
+to{opacity:1;transform:translateY(0);}
+}
+#loveMsg{
+margin-top:25px;
+font-size:1.3rem;
+animation:fadeUp 2s ease;
+}
